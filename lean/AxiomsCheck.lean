@@ -1,0 +1,9 @@
+import SexticSemiDirac
+
+#print axioms SexticSemiDirac.centered_variance_identity
+#print axioms SexticSemiDirac.max_to_min_hyperplane
+#print axioms SexticSemiDirac.kms_rescaled_kernel
+#print axioms SexticSemiDirac.kms_diagonal_dominance
+#print axioms SexticSemiDirac.schur_gap_bound
+#print axioms SexticSemiDirac.cubic_log_inversion
+#print axioms SexticSemiDirac.exponential_inversion

@@ -1,0 +1,35 @@
+[1] 50-digit mpmath analytic integral identities
+  B(1/6, 1/3)/6 = 1.4021821053254542612, quad diff = 2.673e-51
+  2D scalar edge const = 0.22316421317754666476, diff = 3.341e-52
+  strip t^2 at s=1e-12: 0.769708198904882936, asinh diff = 1.336e-51
+[2] Centered vs translated Gaussian Birman-Schwinger spectrum
+  Gaussian A=1.11291267, C=0.08333333, closed-form b0=-1.054040, b1=-0.089056
+  eps=1.0e-04: b0=-1.040214, b1=-0.032048, mu3=0.444081, trans_diff<1e-10=ok
+  eps=1.0e-06: b0=-1.048375, b1=-0.055334, mu3=0.454909, trans_diff<1e-10=ok
+  eps=1.0e-08: b0=-1.051914, b1=-0.065106, mu3=0.457870, trans_diff<1e-10=ok
+  eps=1.0e-10: b0=-1.053322, b1=-0.070407, mu3=0.459266, trans_diff<1e-10=ok
+  deep eps=1e-20 <e2,K11 e2> match: |err_b1|=2.9e-08
+[3] Asymmetric non-separable two-bump potential verification
+  U_asym: M=4.680652, m=-0.052202, S=12.918213, A=1.658126, C=0.685333
+  closed-form b0=0.045907, b1=-2.245231
+  eps=1.0e-04: b0_est=+0.076421, b1_est=-2.078194, mu3=0.483459
+  eps=1.0e-06: b0_est=+0.100016, b1_est=-2.196570, mu3=0.524854
+  eps=1.0e-08: b0_est=+0.074390, b1_est=-2.219767, mu3=0.551903
+  eps=1.0e-10: b0_est=+0.057142, b1_est=-2.225348, mu3=0.564425
+  deep eps=1e-20 diagonal plateau match: |err_b0|=6e-07, |err_b1|=8e-07
+[4] Weak-coupling eigenvalue root matching (eps_1(v) and eps_2(v))
+  ground v=0.060: eps1=2.210621e-04, lead_err=3.469e-01, 3-term_err=7.271e-02
+  ground v=0.040: eps1=7.131663e-05, lead_err=2.370e-01, 3-term_err=3.494e-02
+  ground v=0.020: eps1=9.799760e-06, lead_err=1.253e-01, 3-term_err=1.012e-02
+  excited v=0.600: eps2=9.0919e-10, asymp=7.0793e-10, ratio=1.2843
+  excited v=0.500: eps2=1.5929e-11, asymp=1.2966e-11, ratio=1.2285
+  excited v=0.420: eps2=1.5920e-13, asymp=1.3411e-13, ratio=1.1871
+[5] Theorem 2 counterexample: KMS matrix >= 1/3, hyperplane cancellation, and p<1 moment
+  N= 4: min_eig(4^(-|i-j|))=0.646079 >= 0.333333, mp80 hyperplane diff=3.8e-80
+  N= 8: min_eig(4^(-|i-j|))=0.612929 >= 0.333333, mp80 hyperplane diff=4.7e-76
+  N=12: min_eig(4^(-|i-j|))=0.605995 >= 0.333333, mp80 hyperplane diff=2.4e-74
+  N=20: min_eig(4^(-|i-j|))=0.602237 >= 0.333333, mp80 hyperplane diff=1.7e-69
+  moment series p=0.50: r=16^(p-1)=0.250000 < 1, sum=0.444444, partial_1000=0.444444
+  moment series p=0.90: r=16^(p-1)=0.757858 < 1, sum=12.925542, partial_1000=12.925542
+  moment series p=0.99: r=16^(p-1)=0.972655 < 1, sum=1300.772283, partial_1000=1300.772283
+ALL PASS

@@ -1,0 +1,5 @@
+Crosscheck Gaussian (mp35 analytic u): b0=-1.054040379, b1=-0.08905629865
+Crosscheck U_asym (analytic FT quad): b0=0.045907, b1=-2.245231
+Crosscheck cubic-log root v=0.01: eps=1.2919173e-6, 3-term rel_err=0.002773
+Crosscheck KMS min_eigs N=(4,8,16,24): [0.646079, 0.612929, 0.603447, 0.601568] >= 0.333333
+CROSSCHECK PASS

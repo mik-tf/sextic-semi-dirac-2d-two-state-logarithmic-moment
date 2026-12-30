@@ -1,0 +1,26 @@
+Adversarial Boundary-Hypothesis Scan (MT-425)
+Paper: sextic-semi-dirac-2d-two-state-logarithmic-moment
+Date: 2026-12-30
+
+Scanned Theorems 1.1 and 1.2 and Lemmas 2.1, 2.2, 3.1, 3.2, and 4.1 for boundary-hypothesis edge cases:
+
+1. Mass parameter D > 0:
+   - Essential spectrum gap is (-D, D); at D = 0 the gap closes and the threshold mechanism vanishes (outside scope).
+   - For all D > 0, the lower half-gap (-D, 0] is free of eigenvalues for v ||U||_inf < D because sup_{E <= 0} ||K_+(E)|| <= ||U||_inf / D.
+
+2. Potential regularity, positivity, and moment hypotheses (U in L^inf(R^2), U >= 0, 0 < M = int U < inf, int (1 + x^2 log(2 + |x|) + y^2) U < inf):
+   - No spatial symmetry (evenness in x or y, radial symmetry, or separability) is assumed in Theorem 1.1.
+   - Translation invariance of S, b_0, b_1, and the Birman-Schwinger spectrum (with equivariant center m -> m + x_0) is proved via [H_0, T_{x_0, y_0}] = 0 and verified numerically to 1.82e-12 across eps = 1e-4 .. 1e-10 for x_0 = 3.0 vs x_0 = 0.0.
+   - Non-symmetric, non-separable two-bump potential U_asym verified numerically (code/verify.py) across eps = 1e-4 .. 1e-10 and eps = 1e-20 (diagonal plateau match within 5.72e-7 and 7.95e-7).
+   - Strict positivity S = int (x - m)^2 U > 0 holds automatically for any U in L^inf(R^2) with U >= 0 and M > 0: if S = 0 then U = 0 a.e. off the null-measure line {x = m}, contradicting M > 0.
+   - If U is sign-changing (not U >= 0), the Birman-Schwinger factorization sqrt(U) loses positivity; outside scope.
+   - If M = 0 (U = 0 a.e.), H(v) = H_0 has no discrete spectrum; outside scope.
+
+3. Sharpness of logarithmic moment exponent p = 1 (Theorem 1.2):
+   - If the logarithmic moment fails even while the ordinary second moment int (1 + x^2 + y^2) U < inf holds (indeed int x^2 (log(2+|x|))^p U < inf for every p < 1), Theorem 1.2 exhibits a bounded, y-compactly supported U >= 0 with infinitely many bound states in (0, D) for every sufficiently small v > 0.
+   - Leading log slope C = D S / (6 pi) in Q survives finite second moments by dominated convergence after dividing by log(1/eps), whereas boundedness of b_1 and the finite two-state count fail at p < 1.
+
+4. Spinor coupling and Schur stability:
+   - Off-diagonal resolvent blocks K_{12}(E), K_{21}(E) converge in Hilbert-Schmidt norm (low momentum in L^1, high momentum in L^2) to bounded compact operators as E -> D^-, while ||K_{22}(E)|| = O(eps^{2/3}) -> 0.
+   - Because mu_1 ~ A eps^{-1/3} and mu_2 ~ C log(1/eps) diverge while ||K_{12}(E)|| = O(1), the lower-spinor Schur shifts are O(eps^{1/3}) and O(1/log(1/eps)) = o(1), leaving b_0 and b_1 equal to the exact upper-diagonal limits.
+   - Note that cubic_log_inversion requires boundedness eps(v) <= M (verified for discrete eigenvalues in (-D, D), where 0 < eps(v) < 2D) to exclude the spurious large-epsilon root e^{-b_0/C} exp(1/(Cv)) -> +inf.

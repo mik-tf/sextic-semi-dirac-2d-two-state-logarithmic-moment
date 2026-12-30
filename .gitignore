@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+lean/.lake/
+lean/_ChallengeMatch.lean
+*.aux
+*.log
+*.out
+*.toc
+*.tex

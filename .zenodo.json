@@ -1,0 +1,32 @@
+{
+  "title": "Two-state weak-coupling dichotomy, centered asymptotic law, and sharp logarithmic moment threshold for two-dimensional massive sextic-linear semi-Dirac operators",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/sextic-semi-dirac-2d-two-state-logarithmic-moment",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We establish an exact weak-coupling spectral dichotomy for the two-dimensional massive sextic-linear semi-Dirac operator H(v) = (-i d_x)^3 sigma_x - i d_y sigma_y + D sigma_z - v U(x, y) I on L^2(R^2; C^2) with D &gt; 0. For every bounded, nonnegative, nonzero potential U satisfying int (1 + x^2 log(2 + |x|) + y^2) U(x, y) dx dy &lt; infinity with no spatial symmetry assumed, the Birman-Schwinger eigenvalues at E = D - epsilon satisfy mu_1(epsilon) = A epsilon^(-1/3) - C log(1/epsilon) + b_0 + o(1), mu_2(epsilon) = C log(1/epsilon) + b_1 + o(1), and sup mu_3 &lt; infinity, with translation-invariant closed-form constants A, C, b_0, b_1 depending on the mass M and centered variance S = int (x - m)^2 U &gt; 0. For all sufficiently small v &gt; 0, H(v) has no eigenvalues in (-D, 0] and exactly two simple discrete eigenvalues in (0, D) obeying cubic ground-state scaling epsilon_1(v) = A^3 v^3 (1 - 9 C v log(1/(A v)) + 3 b_0 v + o(v)) and exponential excited-state scaling epsilon_2(v) = exp(b_1/C) exp(-1/(C v)) (1 + o(1)). We further prove sharpness of the logarithmic moment exponent 1 by constructing a bounded y-compactly supported potential U &gt;= 0 satisfying int x^2 (log(2 + |x|))^p U &lt; infinity for all p &lt; 1 whose odd-pair Kac-Murdock-Szego block [4^(-|i-j|)] &gt;= (1/3) I drives every mu_n(epsilon) to +infinity, yielding infinitely many gap bound states for every small v &gt; 0. Core algebraic, Kac-Murdock-Szego, Schur-gap, and asymptotic inversion lemmas are formalized in Lean 4 without sorry, alongside pure-Python verification.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "semi-Dirac operator",
+    "sextic-linear dispersion",
+    "weak coupling",
+    "Birman-Schwinger principle",
+    "logarithmic moment threshold",
+    "Kac-Murdock-Szego matrix",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

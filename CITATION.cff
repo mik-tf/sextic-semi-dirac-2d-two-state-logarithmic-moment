@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite as below."
+title: "Two-state weak-coupling dichotomy, centered asymptotic law, and sharp logarithmic moment threshold for two-dimensional massive sextic-linear semi-Dirac operators"
+type: software
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-30
+version: "1.0"
+repository-code: "https://github.com/mik-tf/sextic-semi-dirac-2d-two-state-logarithmic-moment"
+license: MIT
+keywords:
+  - semi-Dirac operator
+  - sextic-linear dispersion
+  - weak coupling
+  - Birman-Schwinger principle
+  - logarithmic moment threshold
+  - Kac-Murdock-Szego matrix
+  - Lean 4
+preferred-citation:
+  type: article
+  title: "Two-state weak-coupling dichotomy, centered asymptotic law, and sharp logarithmic moment threshold for two-dimensional massive sextic-linear semi-Dirac operators"
+  authors:
+    - family-names: Perreault
+      given-names: Michaël
+      orcid: "https://orcid.org/0009-0003-0017-7658"
+      affiliation: Independent researcher
+  year: 2026
+  month: 12
+  license: CC-BY-4.0

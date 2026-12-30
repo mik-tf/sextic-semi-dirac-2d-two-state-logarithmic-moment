@@ -1,0 +1,26 @@
+⚠ [18250/18258] Replayed SexticSemiDirac.VarianceIdentity
+warning: SexticSemiDirac/VarianceIdentity.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18258] Ran SexticSemiDirac.VarianceIdentity:irArts
+warning: SexticSemiDirac/VarianceIdentity.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18258] Replayed SexticSemiDirac.KacMurdockSzego
+warning: SexticSemiDirac/KacMurdockSzego.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18253/18258] Ran SexticSemiDirac.KacMurdockSzego:irArts
+warning: SexticSemiDirac/KacMurdockSzego.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18254/18258] Replayed SexticSemiDirac.SchurAndAsymptotics
+warning: SexticSemiDirac/SchurAndAsymptotics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: SexticSemiDirac/SchurAndAsymptotics.lean:271:6: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [18255/18258] Ran SexticSemiDirac.SchurAndAsymptotics:irArts
+warning: SexticSemiDirac/SchurAndAsymptotics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18258 jobs).
+'SexticSemiDirac.centered_variance_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SexticSemiDirac.max_to_min_hyperplane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SexticSemiDirac.kms_rescaled_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SexticSemiDirac.kms_diagonal_dominance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SexticSemiDirac.schur_gap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SexticSemiDirac.cubic_log_inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SexticSemiDirac.exponential_inversion' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -2,7 +2,9 @@
 
 Michaël Perreault (ORCID 0009-0003-0017-7658), Independent researcher
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-31.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822447.svg)](https://doi.org/10.5281/zenodo.25822447)
 
 Prerelease snapshot; target public repository `https://github.com/mik-tf/sextic-semi-dirac-2d-two-state-logarithmic-moment` (DOI to be added on release).
 

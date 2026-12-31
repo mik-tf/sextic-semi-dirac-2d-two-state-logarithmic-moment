@@ -2,7 +2,7 @@
 title: "Two-state weak-coupling dichotomy, centered asymptotic law, and sharp logarithmic moment threshold for two-dimensional massive sextic-linear semi-Dirac operators"
 author: "Michaël Perreault"
 description: "Unconditional two-state weak-coupling dichotomy and centered two-term Birman-Schwinger asymptotics for 2D massive sextic-linear semi-Dirac operators under a finite x^2 log(2+|x|) + y^2 moment, plus an explicit counterexample proving sharpness of the logarithmic exponent 1, with Lean 4 formalization and pure-Python verification."
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -34,7 +34,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 81Q10, 35P15, 47A55.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822447](https://doi.org/10.5281/zenodo.25822447). Preprint. CC BY 4.0.*
 
 # Introduction {#sec.intro}
 
@@ -327,7 +327,7 @@ The logarithmic factor $\log(2 + |x|)$ in the moment hypothesis is sharp: the ex
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/sextic-semi-dirac-2d-two-state-logarithmic-moment (the archived DOI is added in version 1.0.1):
+The code and data are archived at https://github.com/mik-tf/sextic-semi-dirac-2d-two-state-logarithmic-moment (DOI: 10.5281/zenodo.25822447):
 the pure-Python verification suite (`code/verify.py`, `code/run_all.py`, and `code/crosscheck.py`), the Lean 4 formalization in `lean/` (`SexticSemiDirac.lean`, modules `VarianceIdentity.lean`, `KacMurdockSzego.lean`, and `SchurAndAsymptotics.lean` under `lean/SexticSemiDirac/`, plus `AxiomsCheck.lean` and `Challenge.lean`), the figure scripts (`make_figures.py` under `figures/` and `make_intro_figure.py` under `intro/figures/`), and the recorded verification logs (`verify.txt`, `crosscheck.txt`, `boundary_scan.txt`, `lean_verify.txt`, and `SHA256SUMS` under `results/`). To reproduce the numerical checks in Python with `numpy` and `mpmath`, run:
 
 ```bash
